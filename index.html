@@ -9,10 +9,12 @@
 <meta property="og:title" content="April Rose Gerada | Executive Assistant &amp; Administrative Support">
 <meta property="og:description" content="Reliable executive and administrative support that keeps your business organized, responsive, and moving forward.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://acegerada2.github.io/april-rose-gerada-portfolio/april-rose-portrait.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23ff2f92'/><text x='50' y='68' font-size='44' font-family='Georgia,serif' font-weight='700' fill='%23000' text-anchor='middle'>AR</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,400..700&family=Fraunces:opsz,wght@9..144,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="april-rose-portrait.webp" type="image/webp">
 <style>
 :root{
   --pink:#ff2f92; --pink-hover:#ec137c; --pink-soft:#fff0f7; --pink-deep:#a1004f;
@@ -21,8 +23,8 @@
   --muted:#555555; --muted2:#7b7b7b; --line:#f3d8e6; --line-strong:#e7b9d1;
   --focus:#ff2f92; --shadow:0 2px 12px rgba(0,0,0,.06); --shadow-lg:0 18px 44px rgba(0,0,0,.12);
   --r-card:1rem; --r-btn:.6rem; --r-chip:.55rem;
-  --font-h:"Fraunces",Georgia,"Times New Roman",serif;
-  --font-b:"Figtree",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --font-h:"Outfit",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --font-b:"Work Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --pad-x:clamp(1rem,4vw,1.5rem); --sec-y:clamp(3.5rem,7vw,6rem);
 }
 [data-theme="dark"]{
@@ -87,29 +89,44 @@ header{position:fixed;inset:0 0 auto;z-index:80}
 [data-theme="dark"] #themeBtn .moon{display:none}[data-theme="dark"] #themeBtn .sun{display:block}
 
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:8rem 1.25rem 4rem;text-align:center;color:#fff;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.48)),url('april-rose-professional-fallback.jpg') center 28%/cover no-repeat;position:relative}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,47,146,.25),transparent 40%),radial-gradient(circle at 85% 75%,rgba(14,159,159,.25),transparent 42%);pointer-events:none}
-.hero .wrap{position:relative;z-index:2}
-.hero h1{color:#fff;font-size:clamp(2.4rem,6vw,4.6rem);margin:1rem 0 .8rem;max-width:60rem;margin-left:auto;margin-right:auto}
-.hero .hero_desc{font-size:clamp(1.05rem,2.2vw,1.6rem);font-weight:600;color:rgba(255,255,255,.9);max-width:45rem;margin:0 auto}
-.hero .tagline{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:.45rem .8rem;border-radius:99px;display:inline-block;backdrop-filter:blur(4px)}
-.hero .avail{margin-top:1.6rem;display:inline-flex;align-items:center;gap:.55rem;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:.5rem .85rem;font-size:.85rem;font-weight:700}
+.hero{min-height:100vh;display:flex;align-items:center;padding:8rem 1.25rem 4rem;color:#fff;position:relative;overflow:hidden;background:radial-gradient(circle at 12% 18%,rgba(255,47,146,.34),transparent 38%),radial-gradient(circle at 88% 78%,rgba(14,159,159,.32),transparent 42%),linear-gradient(135deg,#080808 0%,#141414 52%,#071a1a 100%)}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 80%);mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 80%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(260px,.88fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;text-align:left;max-width:78rem}
+.hero h1{color:#fff;font-size:clamp(2.6rem,6.4vw,5rem);line-height:1.04;margin:1rem 0 1rem;max-width:36rem;text-align:left}
+.hero .hero_desc{font-size:clamp(1.05rem,2vw,1.45rem);font-weight:500;color:rgba(255,255,255,.88);max-width:34rem;margin:0}
+.hero .tagline{color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:.45rem .8rem;border-radius:99px;display:inline-block;backdrop-filter:blur(4px)}
+.hero .btn-group{justify-content:flex-start;margin-top:1.9rem}
+.hero .btn-light{border-color:rgba(255,255,255,.45);color:#fff}
+.hero .btn-light:hover{background:rgba(255,255,255,.12)}
+.hero .avail{margin-top:1.7rem;display:inline-flex;align-items:center;gap:.55rem;background:rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:.5rem .85rem;font-size:.85rem;font-weight:700}
 .hero .avail .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(45,212,191,.25)}
+.hero-portrait{position:relative;justify-self:center;width:100%;max-width:26rem}
+.hero-portrait::before{content:"";position:absolute;inset:-1.1rem -1.1rem 1.1rem 1.1rem;border:2px solid rgba(255,47,146,.65);border-radius:1.5rem;transform:rotate(2deg);z-index:-1}
+.hero-portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 22%;border-radius:1.25rem;border:1px solid rgba(255,255,255,.25);box-shadow:0 26px 70px rgba(0,0,0,.55)}
+.hero-portrait .portrait-tag{position:absolute;left:1rem;bottom:1rem;background:rgba(0,0,0,.62);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:.45rem .8rem;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;backdrop-filter:blur(6px)}
+
+/* feature banner */
+.feature-banner{color:#fff;text-align:center;padding:clamp(4rem,9vw,7rem) 0;position:relative;background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.6)),url('april-rose-wide.webp') center/cover no-repeat}
+.feature-banner::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,47,146,.22),transparent 40%),radial-gradient(circle at 85% 80%,rgba(14,159,159,.22),transparent 42%);pointer-events:none}
+.feature-banner .wrap{position:relative;z-index:1}
+.feature-banner h2{color:#fff;font-size:clamp(2rem,4.6vw,3.2rem);max-width:52rem;margin:.7rem auto .9rem}
+.feature-banner .lead{color:rgba(255,255,255,.84);margin-left:auto;margin-right:auto}
+.feature-banner .tagline{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:.4rem .8rem;border-radius:99px;display:inline-block}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.about-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1.5rem,4vw,3rem);align-items:start}
 .about-card{padding:1.6rem}
 .about-card h2{font-size:2rem;margin-bottom:1rem}
 .about-list{list-style:none;display:grid;gap:.7rem;margin-top:1rem}
 .about-list li{padding:.85rem 1rem;background:var(--card2);border:1px solid var(--line);border-radius:.8rem}
 .about-list b{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:.2rem}
 .about-copy p{margin-bottom:.9rem;max-width:38rem}
-.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.4rem;list-style:none}
+.about-facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;margin-top:1.4rem;list-style:none}
 .about-facts li{display:flex;gap:.65rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:.8rem .9rem;font-size:.9rem;font-weight:600;color:var(--muted)}
 .about-facts svg{color:var(--teal);stroke:var(--teal);margin-top:.15rem}
 
 /* help cards */
-.outcome-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
+.outcome-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
 .outcome{padding:1.4rem 1.2rem;border-top:3px solid var(--pink)}
 .outcome:nth-child(2n){border-top-color:var(--teal)}
 .outcome .ic{margin-bottom:.9rem}
@@ -118,7 +135,7 @@ header{position:fixed;inset:0 0 auto;z-index:80}
 .outcome p{font-size:.88rem}
 
 /* tabs */
-.tabs{border:1px solid var(--line);border-radius:var(--r-card);background:var(--card);overflow:hidden;display:grid;grid-template-columns:1fr 1.7fr}
+.tabs{border:1px solid var(--line);border-radius:var(--r-card);background:var(--card);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
 .tablist{display:grid;grid-auto-rows:1fr;border-right:1px solid var(--line)}
 .tab{display:flex;align-items:center;gap:.9rem;text-align:left;padding:1.05rem 1.3rem;background:var(--card2);border:0;border-bottom:1px solid var(--line);color:var(--muted);font-weight:700;cursor:pointer;position:relative}
 .tab:last-child{border-bottom:0}
@@ -140,7 +157,7 @@ header{position:fixed;inset:0 0 auto;z-index:80}
 .result small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.8;margin-bottom:.2rem}
 
 /* experience / tools */
-.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .case{padding:1.55rem;display:flex;flex-direction:column;gap:.8rem}
 .case .meta{display:flex;justify-content:space-between;gap:.7rem;flex-wrap:wrap;align-items:center}
 .case .co{font-family:var(--font-h);font-size:1.2rem;font-weight:700;color:var(--head)}
@@ -148,7 +165,7 @@ header{position:fixed;inset:0 0 auto;z-index:80}
 .case .row b{display:block;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted2);margin-bottom:.2rem}
 .case .row p{font-size:.93rem}
 .case .result{margin-top:auto}
-.tool-cats{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
+.tool-cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
 .tcat{padding:1.3rem 1.15rem}
 .tcat .ic{margin-bottom:.8rem}
 .tcat h3{font-size:.94rem;margin-bottom:.75rem}
@@ -161,7 +178,7 @@ header{position:fixed;inset:0 0 auto;z-index:80}
 .contact h2{color:#fff}
 .contact .tagline{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:.4rem .8rem;border-radius:99px;display:inline-block}
 .contact .lead{color:rgba(255,255,255,.82);margin-left:auto;margin-right:auto}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem;text-align:left}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin-top:2.5rem;text-align:left}
 .clink{display:flex;align-items:center;gap:1rem;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14);border-radius:.8rem;padding:1rem 1.1rem;transition:.2s}
 .clink:hover{border-color:var(--pink);transform:translateY(-2px)}
 .clink b{display:block;color:#fff;font-size:.98rem}
@@ -187,26 +204,30 @@ footer .logo small{color:#999}
 #icons{display:none}
 
 /* responsive */
-@media(max-width:1100px){.outcome-grid{grid-template-columns:repeat(3,1fr)}.tool-cats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:1100px){.outcome-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tool-cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){
   .navlinks{display:none}.burger{display:grid}
   .navrow-open .navlinks{display:flex;position:absolute;top:100%;left:var(--pad-x);right:var(--pad-x);flex-direction:column;align-items:stretch;background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 1rem 1rem;padding:.75rem;box-shadow:var(--shadow-lg)}
   .navrow-open .navlinks a{padding:.8rem 1rem;font-size:1rem}
-  .hero{min-height:92vh}
-  .about-grid,.tabs,.cases,.contact-grid{grid-template-columns:1fr}
+  .hero{min-height:auto;padding-top:7rem}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);text-align:left}
+  .hero-portrait{max-width:22rem;margin-top:.5rem}
+  .hero .btn-group{justify-content:flex-start}
+  .about-grid,.tabs,.cases,.contact-grid{grid-template-columns:minmax(0,1fr)}
   .tablist{border-right:0;border-bottom:1px solid var(--line)}
   .contact-grid{margin-top:2rem}
 }
 @media(max-width:640px){
-  .outcome-grid,.tool-cats,.about-facts{grid-template-columns:1fr 1fr}
+  .outcome-grid,.tool-cats,.about-facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .hero h1{font-size:clamp(2.1rem,10vw,3rem)}
-  .hero .btn-group{flex-direction:column}
+  .hero .btn-group{flex-direction:column;align-items:stretch}
   .hero .btn{width:100%;max-width:22rem}
+  .hero-portrait::before{inset:-.7rem -.7rem .7rem .7rem}
   .about-card,.case,.tcat{padding:1.15rem}
   .tab{padding:.85rem 1rem}
   .footer-bottom{flex-direction:column}
 }
-@media(max-width:420px){.outcome-grid,.tool-cats,.about-facts{grid-template-columns:1fr}.nav-cta .btn-primary{display:none}.logo small{display:none}}
+@media(max-width:420px){.outcome-grid,.tool-cats,.about-facts{grid-template-columns:minmax(0,1fr)}.nav-cta .btn-primary{display:none}.logo small{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 <script>try{if(localStorage.getItem('arg-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
@@ -263,14 +284,31 @@ footer .logo small{color:#999}
 <main id="main">
 <section class="hero" id="home">
   <div class="wrap">
-    <p class="tagline">Executive Assistant &bull; Administrative Support &bull; Client Care</p>
-    <h1>Hi, I'm <span class="gradient-text">April Rose Gerada</span></h1>
-    <p class="hero_desc">Reliable support that keeps your business organized, responsive, and moving forward.</p>
-    <div class="btn-group">
-      <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=aprilrosegerada@gmail.com&su=Hello%20April%20Rose">Work With Me</a>
-      <a class="btn btn-light" href="#about">Get to Know Me</a>
+    <div class="hero-copy">
+      <p class="tagline">Executive Assistant &bull; Administrative Support &bull; Client Care</p>
+      <h1>Hi, I'm <span class="gradient-text">April Rose Gerada</span></h1>
+      <p class="hero_desc">Reliable support that keeps your business organized, responsive, and moving forward.</p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=aprilrosegerada@gmail.com&su=Hello%20April%20Rose">Work With Me</a>
+        <a class="btn btn-light" href="#about">Get to Know Me</a>
+      </div>
+      <div class="avail"><span class="dot"></span>Open to opportunities</div>
     </div>
-    <div class="avail"><span class="dot"></span>Open to opportunities</div>
+    <div class="hero-portrait">
+      <picture>
+        <source srcset="april-rose-portrait.webp" type="image/webp">
+        <img src="april-rose-portrait.jpg" alt="April Rose Gerada, Executive Assistant and Administrative Support professional" width="864" height="1152" fetchpriority="high">
+      </picture>
+      <span class="portrait-tag">Professional services</span>
+    </div>
+  </div>
+</section>
+
+<section class="feature-banner" id="approach">
+  <div class="wrap">
+    <p class="tagline">How I work</p>
+    <h2>Expressive clarity. Without unnecessary noise.</h2>
+    <p class="lead">I turn scattered admin, client care, and marketing tasks into a calm, dependable workflow — so you can focus on decisions, not follow-ups.</p>
   </div>
 </section>
 
